@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Secure Bank Ltd.</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Secure Bank Ltd.</h1>
+        <p>Smart Banking | Secure Future</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Banking Portal</a>
+        <a href="student.html">Student Result</a>
+        <a href="electricity.html">Electricity Bill</a>
+        <a href="shopping.html">Shopping Bill</a>
+    </nav>
+
+    <main>
+
+        <h1>Online Banking Utilities</h1>
+
+        <div class="container">
+
+            <!-- Loan Eligibility Checker -->
+
+            <section class="card">
+
+                <h2>Loan Eligibility Checker</h2>
+
+                <label>Age</label>
+                <input type="number" id="age"
+                       placeholder="Enter your age">
+
+                <label>Monthly Income (₹)</label>
+                <input type="number" id="income"
+                       placeholder="Enter monthly income">
+
+                <label>Credit Score</label>
+                <input type="number" id="creditScore"
+                       placeholder="Enter credit score">
+
+                <button onclick="checkEligibility()">
+                    Check Eligibility
+                </button>
+
+                <div class="result" id="loanResult"></div>
+
+            </section>
+
+
+            <!-- EMI Calculator -->
+
+            <section class="card">
+
+                <h2>EMI Calculator</h2>
+
+                <label>Loan Amount (₹)</label>
+                <input type="number" id="loanAmount">
+
+                <label>Annual Interest Rate (%)</label>
+                <input type="number" id="emiRate">
+
+                <label>Loan Duration (Years)</label>
+                <input type="number" id="loanYears">
+
+                <button onclick="showEMI()">
+                    Calculate EMI
+                </button>
+
+                <div class="result" id="emiResult"></div>
+
+            </section>
+
+
+            <!-- Interest Calculator -->
+
+            <section class="card">
+
+                <h2>Interest Calculator</h2>
+
+                <label>Principal Amount (₹)</label>
+                <input type="number" id="principal">
+
+                <label>Annual Interest Rate (%)</label>
+                <input type="number" id="interestRate">
+
+                <label>Duration (Years)</label>
+                <input type="number" id="interestYears">
+
+                <label>Interest Type</label>
+
+                <select id="interestType">
+                    <option value="simple">
+                        Simple Interest
+                    </option>
+
+                    <option value="compound">
+                        Compound Interest
+                    </option>
+                </select>
+
+                <button onclick="calculateInterest()">
+                    Calculate Interest
+                </button>
+
+                <div class="result" id="interestResult"></div>
+
+            </section>
+
+
+            <!-- Account Balance Utility -->
+
+            <section class="card">
+
+                <h2>Account Balance Utility</h2>
+
+                <p>Initial Balance: ₹10,000</p>
+
+                <label>Transaction Amount (₹)</label>
+                <input type="number" id="transactionAmount">
+
+                <label>Transaction Type</label>
+
+                <select id="transactionType">
+                    <option value="deposit">Deposit</option>
+                    <option value="withdraw">Withdraw</option>
+                    <option value="balance">Check Balance</option>
+                </select>
+
+                <button onclick="performTransaction()">
+                    Submit Transaction
+                </button>
+
+                <div class="result" id="accountResult"></div>
+
+            </section>
+
+
+            <!-- Interest Table -->
+
+            <section class="card">
+
+                <h2>Year-wise Interest Table</h2>
+
+                <label>Deposit Amount (₹)</label>
+                <input type="number" id="depositAmount">
+
+                <label>Annual Interest Rate (%)</label>
+                <input type="number" id="depositRate">
+
+                <label>Number of Years</label>
+                <input type="number" id="depositYears">
+
+                <button onclick="generateInterestTable()">
+                    Generate Table
+                </button>
+
+                <div class="result" id="tableResult"></div>
+
+            </section>
+
+
+            <!-- Variable Scope -->
+
+            <section class="card">
+
+                <h2>JavaScript Scope Demonstration</h2>
+
+                <p>
+                    Demonstration of var, let, const,
+                    for, while and do-while loops.
+                </p>
+
+                <button onclick="demonstrateScope()">
+                    Demonstrate Variable Scope
+                </button>
+
+                <button onclick="demonstrateLoops()">
+                    Demonstrate Loops
+                </button>
+
+                <div class="result" id="scopeResult"></div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Secure Bank Ltd. | Educational Banking Portal</p>
+    </footer>
+
+</body>
+</html>
