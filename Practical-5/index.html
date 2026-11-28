@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="author" content="26CE017">
+    <title>CityCare Hospital | Patient Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="wrap top"><a class="logo" href="#">CityCare <span>Hospital</span></a><small>Patient Registration
+                Portal</small></div>
+    </header>
+    <main class="wrap">
+        <div class="intro">
+            <p class="eyebrow">WELCOME TO CITYCARE</p>
+            <h1>Patient Registration</h1>
+            <p>Enter your details carefully. Fields marked * are required.</p>
+        </div>
+        <form id="patientForm" novalidate>
+            <section>
+                <h2>Personal Information</h2>
+                <div class="form-grid">
+                    <div class="field"><label for="fullName">Full Name *</label><input id="fullName" type="text"
+                            maxlength="50" placeholder="e.g. Aarya Patel" required><small id="nameError"
+                            class="error"></small></div>
+                    <div class="field"><label for="email">Email Address *</label><input id="email" type="email"
+                            maxlength="80" placeholder="name@example.com" required><small id="emailError"
+                            class="error"></small></div>
+                    <div class="field"><label for="mobile">Mobile Number *</label><input id="mobile" type="tel"
+                            inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required><small
+                            id="mobileError" class="error"></small></div>
+                    <div class="field"><label for="dob">Date of Birth *</label><input id="dob" type="date"
+                            required><small id="dobError" class="error"></small></div>
+                    <fieldset class="field">
+                        <legend>Gender *</legend><label class="inline"><input type="radio" name="gender" value="Female">
+                            Female</label><label class="inline"><input type="radio" name="gender" value="Male">
+                            Male</label><label class="inline"><input type="radio" name="gender" value="Other">
+                            Other</label><small id="genderError" class="error"></small>
+                    </fieldset>
+                    <div class="field"><label for="blood">Blood Group *</label><select id="blood" required>
+                            <option value="">Select blood group</option>
+                            <option>A+</option>
+                            <option>A-</option>
+                            <option>B+</option>
+                            <option>B-</option>
+                            <option>AB+</option>
+                            <option>AB-</option>
+                            <option>O+</option>
+                            <option>O-</option>
+                            <option>Unknown</option>
+                        </select><small id="bloodError" class="error"></small></div>
+                    <div class="field full"><label for="address">Address *</label><textarea id="address" rows="3"
+                            maxlength="200" placeholder="Enter complete address" required></textarea><small
+                            id="addressError" class="error"></small></div>
+                </div>
+            </section>
+            <section>
+                <h2>Account Security</h2>
+                <div class="form-grid">
+                    <div class="field"><label for="password">Create Password *</label><input id="password"
+                            type="password" minlength="8" maxlength="32" placeholder="At least 8 characters"
+                            required><small class="hint">At least 8 characters, one letter and one number.</small><small
+                            id="passwordError" class="error"></small></div>
+                    <div class="field"><label for="confirm">Confirm Password *</label><input id="confirm"
+                            type="password" required><small id="confirmError" class="error"></small></div>
+                    <div class="field full"><label for="report">Upload Medical Report (Optional)</label><input
+                            id="report" type="file" accept=".pdf,.jpg,.jpeg,.png"><small class="hint">PDF, JPG or PNG;
+                            maximum 2 MB.</small><small id="fileError" class="error"></small></div>
+                </div>
+            </section>
+            <section><label class="consent"><input id="consent" type="checkbox"> I confirm that the information provided
+                    is correct. *</label><small id="consentError" class="error"></small><button type="submit">Submit
+                    Registration</button><button type="reset" class="reset">Clear Form</button></section>
+            <p id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+        <p class="privacy">Demo only: information is validated in your browser and is not sent to a hospital or saved to
+            a server.</p>
+    </main>
+    <footer>© 2026 CityCare Hospital · Student ID 26CE053</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
