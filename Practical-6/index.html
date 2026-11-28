@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="author" content="26CE017">
+    <title>WanderGo Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav"><a class="brand" href="#">Wander<span>Go</span></a>
+            <nav><a href="#packages">Packages</a><a href="#preferences">Preferences</a></nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">YOUR NEXT JOURNEY STARTS HERE</p>
+                <h1>Explore more.<br><span>Worry less.</span></h1>
+                <p>Discover hand-picked destinations and simple travel packages across India.</p><a class="btn"
+                    href="#packages">Explore packages</a>
+            </div>
+        </section>
+        <section class="container offer"><b>✦ Travel offer</b>
+            <p id="offerMessage">Loading a special offer...</p><small id="offerCounter">Offer 1</small>
+        </section>
+        <section class="container section" id="packages">
+            <div class="section-title">
+                <div>
+                    <p class="eyebrow">FIND YOUR PLACE</p>
+                    <h2>Popular Packages</h2>
+                </div><button id="reloadButton" class="outline">↻ Reload packages</button>
+            </div>
+            <p id="loadingStatus" role="status">Loading travel packages...</p>
+            <div id="packageList" class="cards"></div>
+        </section>
+        <section class="preferences" id="preferences">
+            <div class="container pref-grid">
+                <div>
+                    <p class="eyebrow">MAKE IT YOURS</p>
+                    <h2>Your Travel Preferences</h2>
+                    <p>Save your favourite destination and website theme.</p>
+                </div>
+                <div><label for="destinationSelect">Preferred destination</label><select id="destinationSelect">
+                        <option>Goa</option>
+                        <option>Jaipur</option>
+                        <option>Manali</option>
+                        <option>Udaipur</option>
+                    </select><button id="savePreference" class="btn">Save preference</button><button id="themeButton"
+                        class="outline">Toggle theme</button>
+                    <p id="preferenceStatus" role="status"></p>
+                    <p id="sessionStatus" role="status"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">© 2026 WanderGo Travels · Practical 6 · Student ID 26CE053</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

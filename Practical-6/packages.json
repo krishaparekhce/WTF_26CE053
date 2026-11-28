@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "destination": "Goa",
+    "days": 3,
+    "price": 6499,
+    "description": "Relax on beautiful beaches and enjoy local food.",
+    "symbol": "☀"
+  },
+  {
+    "id": 2,
+    "destination": "Jaipur",
+    "days": 2,
+    "price": 5299,
+    "description": "Explore forts, palaces and colourful markets.",
+    "symbol": "🏰"
+  },
+  {
+    "id": 3,
+    "destination": "Manali",
+    "days": 4,
+    "price": 8999,
+    "description": "Enjoy mountain views and peaceful nature.",
+    "symbol": "❄"
+  },
+  {
+    "id": 4,
+    "destination": "Udaipur",
+    "days": 2,
+    "price": 5799,
+    "description": "Discover lakes, heritage sites and city views.",
+    "symbol": "⛵"
+  }
+]
